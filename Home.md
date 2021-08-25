@@ -12,5 +12,6 @@ Pythonisssa rakenteelliseen muuttujaan voi tallentaa eri tietotyyppejä olevia a
 ```python
 vuosisadat = {'+': 1800, '-': 1900, 'A': 2000} # Sanakirja (dictionary) avain-arvo-parit (key value pair)
 ```
-
+# Suomalainen henkilötunnus
+Suomalaisen henkilötunnuksen rakenne ja historia löytyvät [Wikipediasta](https://fi.wikipedia.org/wiki/Henkil%C3%B6tunnus)
 
